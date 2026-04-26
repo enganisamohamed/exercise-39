@@ -3,22 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simple Post Dashboard</title>
+  <title>Home - Multi Section Website</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <h2>Create a New Post</h2>
-    <form id="postForm">
-      <input type="text" id="title" placeholder="Post Title" required>
-      <input type="url" id="imageURL" placeholder="Image URL (optional)">
-      <textarea id="content" placeholder="Write your post here..." required></textarea>
-      <button type="submit">Add Post</button>
-    </form>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="brand-title">Anisa Website</div>
+    <a href="#" class="toggle-button">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </a>
+    <div class="navbar-links">
+      <ul>
+        <li><a class="active-link" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-    <h3>All Posts</h3>
-    <div id="postsContainer"></div>
-  </div>
+  <!-- Sections -->
+
+<section id="home">
+  <h1>Home</h1>
+  <p>Welcome to our website</p>
+</section>
+
+<section id="about">
+  <h1>About</h1>
+  <p>About our company</p>
+</section>
+
+<section id="services">
+  <h1>Services</h1>
+  <p>What we offer</p>
+</section>
+
+<section id="portfolio">
+  <h1>Portfolio</h1>
+  <p>Our work</p>
+</section>
+
+<section id="blog">
+  <h1>Blog</h1>
+  <p>Latest updates</p>
+</section>
+
+<section id="careers">
+  <h1>Careers</h1>
+  <p>Join our team</p>
+</section>
+
+<section id="contact">
+  <h1>Contact</h1>
+  <p>Get in touch</p>
+</section>
+  <footer>
+    <p>&copy; 2026 Anisa Website. All rights anisa website.</p>
+  </footer>
 
   <script src="script.js"></script>
 </body>

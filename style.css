@@ -1,65 +1,113 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f8f8f8;
-  margin: 0;
-  padding: 0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
 }
 
-.container {
-  max-width: 600px;
-  margin: 50px auto;
-  padding: 20px;
-  background-color: #fff;
-  border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+/* Navbar */
+.navbar {
+    position: fixed;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000;
 }
-
-h2, h3 {
-  text-align: center;
-  color: #333;
+.brand-title {
+     font-size: 1.5em;
+      line-height: 60px;
+     }
+.navbar-links ul {
+     display: flex;
+     list-style: none; }
+.navbar-links li {
+     padding: 0 10px;
+ }
+.navbar-links a {
+    color: white; 
+    text-decoration: none;
+    line-height: 60px;
+    display: block; 
 }
+.navbar-links a:hover {
+     background-color: #444; 
+    }
 
-form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-bottom: 20px;
+/* Toggle button */
+.toggle-button {
+    display: none; 
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+     }
+.toggle-button .bar { 
+    height: 3px;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px; }
+
+section {
+     height: 100vh;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     font-size: 2em;
+     text-align: center; 
+     padding: 20px; 
+     color: white; }
+
+/* Section Colors */
+#home {
+     background-color: #1abc9c;
+     }
+#about { 
+    background-color: #3498db;
+ }
+#services {
+     background-color: #9b59b6;
+     }
+#portfolio {
+     background-color: #e67e22;
+     }
+#blog { 
+    background-color: #e74c3c;
+ }
+#careers { 
+    background-color: #f1c40f; color: black; 
 }
+#contact {
+     background-color: #2c3e50;
+     }
 
-input, textarea {
-  padding: 10px;
-  font-size: 16px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-}
+footer {
+     text-align: center;
+      padding: 10px;
+       background-color: #333; 
+       color: white;
+     }
 
-textarea {
-  resize: vertical;
-  min-height: 80px;
-}
-
-button {
-  padding: 10px;
-  font-size: 16px;
-  background-color: #0077cc;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #005fa3;
-}
-
-.post {
-  background-color: #e9f1ff;
-  padding: 10px;
-  margin-bottom: 10px;
-  border-radius: 5px;
-}
-
-.post img {
-  max-width: 100%;
-  border-radius: 5px;
+@media (max-width: 768px) {
+    .toggle-button {
+         display: flex;
+     }
+    .navbar-links { 
+        width: 100%;
+         max-height: 0; 
+         overflow: hidden;
+          transition: max-height 0.5s ease-out;
+         }
+    .navbar.active .navbar-links { max-height: 500px; }
+    .navbar-links ul { flex-direction: column; }
+    .navbar-links li { text-align: center; padding: 10px 0; }
 }
